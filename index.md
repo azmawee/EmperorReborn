@@ -69,7 +69,7 @@ The count also looks bigger than it is because many of those engines share one s
 BitDefender `Doris` detection alone shows up under seven different vendor names.
 
 You can see the full report for the current release here,
-[VirusTotal report for EmperorReborn-v2.5.zip](https://www.virustotal.com/gui/file/d029a9c0820b91855504066705fd95ae51cddcfab0a5df6aad4a336a6875fd81).
+[VirusTotal report for EmperorReborn-v2.6.zip](https://www.virustotal.com/gui/file/e4962ebd1b15fc941d19be6ebb8687ee4fe9e9a9b53769f24f3b20d3059eec98).
 
 You do not have to take my word for any of this. The entire source is on
 [GitHub](https://github.com/azmawee/EmperorReborn). Read it, and if you would rather not trust my
