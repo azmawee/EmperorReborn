@@ -13,7 +13,7 @@ image: /icon/og-card.png
   "applicationCategory": "GameApplication",
   "operatingSystem": "Windows 10, Windows 11",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "softwareVersion": "2.5",
+  "softwareVersion": "2.6",
   "downloadUrl": "https://github.com/azmawee/EmperorReborn/releases/latest",
   "url": "https://azmawee.github.io/EmperorReborn/",
   "author": { "@type": "Person", "name": "azmawee" },
