@@ -43,14 +43,14 @@ Every release is checksummed so you can confirm a download is the real build and
 with something slipped in. These are the official SHA256 hashes for the latest release, served over
 HTTPS from this site. If a copy you got from anywhere does not match, do not run it.
 
-Check the zip in PowerShell with `Get-FileHash .\EmperorReborn-v2.5.zip -Algorithm SHA256` (or
-`certutil -hashfile EmperorReborn-v2.5.zip SHA256`) and compare it to the hashes below. Each zip also
+Check the zip in PowerShell with `Get-FileHash .\EmperorReborn-v2.6.zip -Algorithm SHA256` (or
+`certutil -hashfile EmperorReborn-v2.6.zip SHA256`) and compare it to the hashes below. Each zip also
 carries a `SHA256SUMS.txt` listing the two executables, so you can verify those after extracting.
 
 ```
-zip                d029a9c0820b91855504066705fd95ae51cddcfab0a5df6aad4a336a6875fd81
-EmperorReborn.exe  a8e306c4a01e77a6e3f541ad106fd9574a799b8263c2f66b277398adc6e82830
-EmperorHooks.dll   9b4378738e1e404782dfaec9f5e8a1bb6d5dcc75d976468f5f82dbd3f5f37c0b
+zip                e4962ebd1b15fc941d19be6ebb8687ee4fe9e9a9b53769f24f3b20d3059eec98
+EmperorReborn.exe  2dcc853bd22ec44d1e3c2ea8882e93521afc1dc9804cbe1a580af4882f6fbd20
+EmperorHooks.dll   9012d76168f73f1d8cee9442681e21a49395f163727266bf36e402d6e2be2a0a
 ```
 
 ## Antivirus false positive
